@@ -1,9 +1,19 @@
 //very first C++ program
 #include <iostream>
+#include <string>
+using namespace std;
+
 
 int main(){
 //hello world
 	std::cout  << "Hello, world!";
+	cout << "Enter something I dont know man D";
+	string input;
+
+	getline(cin,input);
+
+	cout << "you entered:" << input <<'n';
 	return 0;
 }
+
 //end
