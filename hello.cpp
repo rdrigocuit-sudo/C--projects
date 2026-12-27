@@ -12,7 +12,7 @@ int main(){
 
 	getline(cin,input);
 
-	cout << "you entered:" << input <<'n';
+	cout << "you entered:" << input;
 	return 0;
 }
 
