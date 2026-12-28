@@ -12,7 +12,7 @@ int main() {
     //preforms multiplication
     product = num1 * num2;
 
-    cout << "product =" << product;
+    cout << "product =" << product << endl;
 
     return 0;
 }
