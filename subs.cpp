@@ -13,11 +13,11 @@ int main(){
 
     difference = num1 - num2;
 
-    cout << "difference = " << difference << endl;
+    cout << "difference = " << difference << '\n';
 
 
     if (x < 4){
-        cout << "Hello, son of a-";
+        cout << "Hello, son of a-     gun!";
         }
     else if (y > 10){
         cout << "Bye";
