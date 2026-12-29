@@ -5,16 +5,29 @@ int main(){
     cout << "Enter two numbers:";
     cin >> num3 >> num4;
     sum = num3 + num4;
-    cout << "sum ="<<sum <<endl;
+    cout << "sum = "<< sum <<endl;
 
     int x = 5;
-    if (x > 0){
+    int y = 4;
+    if (x >= 5){
         cout << "Positive"<< endl;
     }
-    else if (x = 0){
-        cout << "Equal << endl";
+    else if (x <= 0){
+        cout << "Equal" << '\n';
     }
 
 
-    return 0;
+
+    if (y = 6){
+        cout << "Surprise";
+    }
+    else if (y < 8){
+        cout << "I love you sike";
+    }
+
+    else{
+        cout << "Hello, from C++!";
+    }
+
+     return 0;
 }

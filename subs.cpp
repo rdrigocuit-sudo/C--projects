@@ -5,8 +5,8 @@ using namespace std;
 
 int main(){
     double num1, num2, difference;
-    int x=6;
-    int y=7;
+    int x = 6;
+    int y = 7;
 
     cout << "enter two numbers:";
     cin >> num1 >> num2;
