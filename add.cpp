@@ -18,7 +18,7 @@ int main(){
 
 
 
-    if (y = 6){
+    if (y == 6){
         cout << "Surprise";
     }
     else if (y < 8){
@@ -31,3 +31,5 @@ int main(){
 
      return 0;
 }
+
+

@@ -1,7 +1,10 @@
 #include <iostream>
 using namespace std;
 
+
+
 //begin func;
+void saySomething();
 
 int main(){
     double num1, num2, difference;
@@ -23,10 +26,35 @@ int main(){
         cout << "Bye";
         }
     else{
-        cout << "Hey there <insert emoji>";
+        cout << "Hey there <insert emoji> \n";
         }
-
+    saySomething();
     return 0;
 
 
+}
+int printSomething();
+void saySomething(){
+    cout << "Say something!\n";
+printSomething();
+}
+
+
+int printSomething(){
+    int x = 7;
+    int u = 9.8;
+
+    if (x == 7){
+        cout << "Hey there! Did you say something? I didn't? Did you?\n";
+    }
+
+    else if (u < 7){
+        cout << "I had to add another one or the program would break!\n";
+    }
+    else{
+        cout<< "Hello, world!\n";
+    }
+
+
+    return 0;
 }
