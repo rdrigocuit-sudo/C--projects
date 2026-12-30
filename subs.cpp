@@ -42,7 +42,7 @@ printSomething();
 
 int printSomething(){
     int x = 7;
-    int u = 9.8;
+    int u = 10;
 
     if (x == 7){
         cout << "Hey there! Did you say something? I didn't? Did you?\n";
