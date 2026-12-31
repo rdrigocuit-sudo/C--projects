@@ -1,5 +1,9 @@
 #include <iostream>
 using namespace std;
+
+void PrintSomething();
+
+
 int main(){
     double num3, num4, sum;
     cout << "Enter two numbers:";
@@ -22,14 +26,17 @@ int main(){
         cout << "Surprise";
     }
     else if (y < 8){
-        cout << "I love you sike";
+        cout << "I love you sike\n";
     }
 
     else{
         cout << "Hello, from C++!";
     }
-
-     return 0;
+    PrintSomething();
+    return 0;
 }
 
-
+void PrintSomething(){
+    cout << "Hi there!\n";
+    cout << "How do you do?\n";
+}

@@ -28,18 +28,20 @@ int main(){
     else{
         cout << "Hey there <insert emoji> \n";
         }
+        //reference second function
     saySomething();
     return 0;
 
 
 }
+//second function
 int printSomething();
 void saySomething(){
     cout << "Say something!\n";
 printSomething();
 }
 
-
+//3rd function
 int printSomething(){
     int x = 7;
     int u = 10;
