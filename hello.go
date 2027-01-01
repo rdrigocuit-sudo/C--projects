@@ -25,7 +25,7 @@ func main(){
 }
 
 func SaySomethingElse() {
-	var a, b int
+	var a, b float64
 	fmt.Print("Enter two numbers once more:")
 	fmt.Scan(&a, &b)
 	fmt.Println("Sum:", a+b)
