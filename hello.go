@@ -29,5 +29,6 @@ func SaySomethingElse() {
 	fmt.Print("Enter two numbers once more:")
 	fmt.Scan(&a, &b)
 	fmt.Println("Sum:", a+b)
+	fmt.Println("Difference:", a-b)
 }
 

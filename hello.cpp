@@ -7,7 +7,7 @@ using namespace std;
 int main(){
 //hello world
 	std::cout  << "Hello, world!";
-	cout << "Enter something I dont know man D";
+	cout << "Enter something I dont know man D\n";
 	string input;
 
 	getline(cin,input);
