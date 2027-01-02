@@ -1,6 +1,7 @@
 package main
 
 import "fmt"
+import "time"
 //begin main function
 func main(){
 	var a, b int
@@ -9,6 +10,7 @@ func main(){
 	fmt.Println("Sum:", a+b)
 	//print hello world
 	fmt.Println("hello, from GO!")
+	fmt.Println("The time is", time.Now())
 	//first variable
 	x := 10
 	//if statement
@@ -22,6 +24,7 @@ func main(){
 		fmt.Println("Hello world!")
 	}
 	SaySomethingElse()
+
 }
 
 func SaySomethingElse() {
@@ -30,5 +33,6 @@ func SaySomethingElse() {
 	fmt.Scan(&a, &b)
 	fmt.Println("Sum:", a+b)
 	fmt.Println("Difference:", a-b)
+	return
 }
 
