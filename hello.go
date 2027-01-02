@@ -1,7 +1,11 @@
+//make this executable
 package main
+//import packages
+import (
+	"fmt"
+	"time"
+)
 
-import "fmt"
-import "time"
 //begin main function
 func main(){
 	var a, b int
@@ -23,6 +27,7 @@ func main(){
 	} else {
 		fmt.Println("Hello world!")
 	}
+	//call func SaySomethingElse
 	SaySomethingElse()
 
 }
